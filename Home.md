@@ -10,7 +10,7 @@ Componentes técnicos:
 Desarrollado por:
 Romer Sebastian Diaz Sanchez 
 
-Asesorado por:
+advised by:
 Vini
 
-version 1.0 septiembre 2026
+version 1.0 octuber 2026
